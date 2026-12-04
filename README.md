@@ -138,7 +138,7 @@ Vietnam National University, Ho Chi Minh City (VNU-HCM)
 
 *Account Manager — Technical Support & Sales (Full-time)*
 
-*Mar 2026–Present*
+*Mar 2026–Nov 2026*
 
 - Provide post-sales technical support for digital signatures, point-of-sale software, electronic tax declarations, and e-invoicing systems.
 - Guide business customers through software usage and digital workflows, translating technical functionalities into practical instructions.
