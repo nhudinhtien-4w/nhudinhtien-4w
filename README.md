@@ -30,7 +30,7 @@ Interested in developing reliable machine learning systems and translating resea
 
 **ViRecipeR: A Hybrid Framework for Vietnamese Recipe Recommendation via Semantic Retrieval**
 
-*RIVF 2026 — Accepted, Third Author (Publication Pending)*
+*RIVF 2026 — Accepted, Co-Author (Publication Pending)*
 
 - Contributed to hybrid lexical-semantic ranking and LLM-assisted conversational recommendation.
 - The study benchmarked **7 retrieval methods** on a dataset of **10,263 Vietnamese recipes** collected from three culinary sources.
